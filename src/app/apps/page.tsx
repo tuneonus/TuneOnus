@@ -9,16 +9,16 @@ import { absoluteUrl } from '../../lib/site';
 
 export const metadata: Metadata = {
   title: { absolute: 'Apps | TuneOnus' },
-  description: 'Explore TuneOnus apps and discover PaisiQ, a local-first personal expense and budget tracker.',
+  description: 'Explore TuneOnus apps: PaisiQ for personal finance and TuneStack for offline inventory and stock management.',
   alternates: { canonical: '/apps' },
   openGraph: {
     title: 'Apps | TuneOnus',
-    description: 'Explore TuneOnus apps and discover PaisiQ, a local-first personal expense and budget tracker.',
+    description: 'Explore TuneOnus apps: PaisiQ for personal finance and TuneStack for offline inventory and stock management.',
     url: absoluteUrl('/apps'),
   },
   twitter: {
     title: 'Apps | TuneOnus',
-    description: 'Explore TuneOnus apps and discover PaisiQ, a local-first personal expense and budget tracker.',
+    description: 'Explore TuneOnus apps: PaisiQ for personal finance and TuneStack for offline inventory and stock management.',
   },
 };
 
@@ -31,11 +31,11 @@ export default function AppsPage() {
           <div className={design.intro}>
             <p className={design.eyebrow}>BUILT BY TUNEONUS</p>
             <h1>Small apps.<br /><span className="text-gradient">Everyday possibilities.</span></h1>
-            <p className={styles.description}>Explore our live products, starting with PaisiQ, our personal finance app for Android.</p>
+            <p className={styles.description}>Explore PaisiQ for personal finance and TuneStack for business inventory and stock management.</p>
           </div>
           <section className={design.collection} aria-labelledby="available-apps-title">
             <div className={design.collectionHeader}>
-              <h2 id="available-apps-title">Available now</h2>
+              <h2 id="available-apps-title">Our apps</h2>
               <span className={design.platform}>Android · Google Play</span>
             </div>
             {apps.map((app) => <ProductCard key={app.slug} app={app} showcase />)}

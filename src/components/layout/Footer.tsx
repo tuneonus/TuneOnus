@@ -69,6 +69,7 @@ export default function Footer() {
           <div className={styles.legalLinks}>
             <Link href="/privacy">Privacy Policy</Link>
             <Link href="/privacy/paisiq">PaisiQ Privacy</Link>
+            <Link href="/privacy/tunestack">TuneStack Privacy</Link>
             <Link href="/terms">Terms of Service</Link>
           </div>
         </div>

@@ -11,15 +11,15 @@ export default function ProductCard({ app, showcase = false }: { app: AppItem; s
       <Card className={showcase ? `${styles.productCard} ${styles.showcaseCard}` : styles.productCard}>
         {showcase && (
           <Link href={app.detailsPath} className={styles.cardPreview} aria-label={`Explore ${app.name}`}>
-            <Image src={app.showcase} width={1794} height={876}
-              alt="PaisiQ overview, expense entry, and spending insights shown on three phone screens."
+            <Image src={app.showcase} width={app.showcaseWidth} height={app.showcaseHeight}
+              alt={`${app.name} app preview`}
               sizes="(max-width: 767px) calc(100vw - 32px), (max-width: 1200px) calc(100vw - 64px), 1136px"
               preload className={styles.cardPreviewImage} />
             <span className={styles.previewCaption}>Explore the app <span aria-hidden="true">↗</span></span>
           </Link>
         )}
         <div>
-          <p className={styles.label}>Live on Android · {app.category}</p>
+          <p className={styles.label}>Android · {app.category}</p>
           <div className={styles.identity}>
             <Image src={app.icon} alt={`${app.name} app icon`} width={72} height={72} className={styles.appIcon} />
             <h2 id={`product-${app.slug}`}>{app.name}</h2>
