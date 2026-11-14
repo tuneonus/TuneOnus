@@ -15,9 +15,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl('/apps'), changeFrequency: 'monthly', priority: 0.7 },
     { url: absoluteUrl('/apps/tunestack'), changeFrequency: 'monthly', priority: 0.5 },
     { url: absoluteUrl('/apps/paisiq'), changeFrequency: 'yearly', priority: 0.3 },
+    { url: absoluteUrl('/apps/onusfit'), changeFrequency: 'monthly', priority: 0.5 },
     { url: absoluteUrl('/privacy'), changeFrequency: 'yearly', priority: 0.2 },
     { url: absoluteUrl('/privacy/paisiq'), changeFrequency: 'yearly', priority: 0.2 },
     { url: absoluteUrl('/privacy/tunestack'), changeFrequency: 'yearly', priority: 0.2 },
+    { url: absoluteUrl('/privacy/onusfit'), changeFrequency: 'yearly', priority: 0.3 },
+    { url: absoluteUrl('/onusfit/terms'), changeFrequency: 'yearly', priority: 0.3 },
+    { url: absoluteUrl('/onusfit/delete-account'), changeFrequency: 'yearly', priority: 0.3 },
+    { url: absoluteUrl('/onusfit/support'), changeFrequency: 'yearly', priority: 0.3 },
     { url: absoluteUrl('/terms'), changeFrequency: 'yearly', priority: 0.2 },
   ];
 }
