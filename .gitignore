@@ -1,0 +1,4 @@
+# Each app in apps/ has its own .gitignore. These cover the repo root.
+node_modules/
+.DS_Store
+.vercel
