@@ -3,8 +3,12 @@ import { Geist } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "../components/providers/ThemeProvider";
 import { ScrollProgress } from "../components/ui/ScrollProgress";
+import { WhatsAppWidget } from "../components/ui/WhatsAppWidget";
 import { Analytics } from "@vercel/analytics/react";
 import { siteConfig } from "../lib/site";
+
+// Business WhatsApp number with country code, digits only (set in Vercel env).
+const whatsappNumber = (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "").replace(/\D/g, "");
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -96,6 +100,7 @@ export default function RootLayout({
         <ThemeProvider>
           <ScrollProgress />
           {children}
+          {whatsappNumber ? <WhatsAppWidget phoneNumber={whatsappNumber} /> : null}
           {process.env.VERCEL ? <Analytics /> : null}
         </ThemeProvider>
       </body>
