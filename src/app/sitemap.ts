@@ -1,10 +1,11 @@
 import type { MetadataRoute } from 'next'
-import { absoluteUrl } from '../lib/site';
+import { absoluteUrl, siteConfig } from '../lib/site';
 import { servicePages } from '../content/services';
 export const dynamic = 'force-static';
  
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
+  const lastModified = new Date(siteConfig.lastUpdated);
+  const entries: MetadataRoute.Sitemap = [
     { url: absoluteUrl('/'), changeFrequency: 'monthly', priority: 1 },
     { url: absoluteUrl('/services'), changeFrequency: 'monthly', priority: 0.9 },
     ...servicePages.map(({ slug }) => ({
@@ -25,4 +26,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl('/onusfit/support'), changeFrequency: 'yearly', priority: 0.3 },
     { url: absoluteUrl('/terms'), changeFrequency: 'yearly', priority: 0.2 },
   ];
+  return entries.map((entry) => ({ ...entry, lastModified }));
 }

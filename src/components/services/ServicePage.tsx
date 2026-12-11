@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { ServicePage as ServicePageData } from '../../content/services';
 import { servicesBySlug } from '../../content/services';
+import { apps } from '../../content/apps';
 import Navbar from '../layout/Navbar';
 import Footer from '../layout/Footer';
 import Process from '../sections/Process';
@@ -67,7 +68,7 @@ export default function ServicePage({ service }: { service: ServicePageData }) {
 
         <section className={`section ${styles.altSection}`}>
           <div className="container">
-            <SectionHeading title="Technology Stack" description="Relevant technologies already represented in the TuneOnus engineering stack." />
+            <SectionHeading title="Technology Stack" description="Technologies TuneOnus uses for this kind of work." />
             <ul className={styles.tags} aria-label="Technologies">
               {service.technologies.map((technology) => <li key={technology}>{technology}</li>)}
             </ul>
@@ -78,16 +79,34 @@ export default function ServicePage({ service }: { service: ServicePageData }) {
 
         <section className="section">
           <div className="container">
-            <SectionHeading title="Industries and Product Contexts" description="TuneOnus can support product and workflow challenges in these repository-verified contexts." />
+            <SectionHeading title="Industries and Product Contexts" description="Industries and product types where TuneOnus can help with product and workflow challenges." />
             <ul className={styles.industryGrid}>
               {service.industries.map((industry) => <li key={industry}>{industry}</li>)}
             </ul>
           </div>
         </section>
 
+        {service.examples && service.examples.length > 0 && (
+          <section className="section">
+            <div className="container">
+              <SectionHeading title="Built by TuneOnus" description={`Our own apps that use the same ${service.shortName.toLowerCase()} skills.`} />
+              <div className={styles.relatedGrid}>
+                {apps.filter((app) => service.examples?.includes(app.slug)).map((app) => (
+                  <Link key={app.slug} href={app.detailsPath} className={styles.relatedCard}>
+                    <span>Android · {app.category}</span>
+                    <h3>{app.name}</h3>
+                    <p>{app.tagline}</p>
+                    <strong>Explore {app.name} <span aria-hidden="true">→</span></strong>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
         <section className={`section ${styles.altSection}`}>
           <div className={`container ${styles.faqContainer}`}>
-            <SectionHeading title={`${service.shortName} FAQ`} description="Answers based on the services and capabilities currently documented by TuneOnus." />
+            <SectionHeading title={`${service.shortName} FAQ`} description={`Common questions about ${service.shortName.toLowerCase()} with TuneOnus.`} />
             <div className={styles.faqList}>
               {service.faqs.map((faq) => (
                 <details key={faq.question} className={styles.faqItem}>
