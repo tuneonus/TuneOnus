@@ -22,7 +22,7 @@ export default function ProductCard({ app, showcase = false }: { app: AppItem; s
           <p className={styles.label}>Android · {app.category}</p>
           <div className={styles.identity}>
             <Image src={app.icon} alt={`${app.name} app icon`} width={72} height={72} className={styles.appIcon} />
-            <h2 id={`product-${app.slug}`}>{app.name}</h2>
+            <h3 id={`product-${app.slug}`}>{app.name}</h3>
           </div>
           <p className={styles.brand}>By {app.brand}</p>
           <p className={styles.description}>{app.description}</p>

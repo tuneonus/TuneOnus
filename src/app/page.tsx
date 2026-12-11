@@ -16,7 +16,8 @@ import FAQ from "../components/sections/FAQ";
 import Footer from "../components/layout/Footer";
 import { JsonLd } from "../components/seo/JsonLd";
 import { absoluteUrl, siteConfig } from "../lib/site";
-import { homeFaqs, serviceNames } from "../content/home";
+import { homeFaqs } from "../content/home";
+import { servicePages } from "../content/services";
 import ParticleBackgroundClient from "../components/three/ParticleBackgroundClient";
 
 export const metadata: Metadata = {
@@ -35,7 +36,16 @@ export default function Home() {
           name: siteConfig.name,
           url: siteConfig.url,
           logo: absoluteUrl('/brand-logo.svg'),
-          email: `mailto:${siteConfig.email}`,
+          image: absoluteUrl(siteConfig.ogImage),
+          description: siteConfig.description,
+          email: siteConfig.email,
+          sameAs: siteConfig.sameAs,
+          contactPoint: {
+            '@type': 'ContactPoint',
+            contactType: 'sales',
+            email: siteConfig.email,
+            availableLanguage: ['English'],
+          },
         },
         {
           '@context': 'https://schema.org',
@@ -46,12 +56,14 @@ export default function Home() {
           publisher: { '@id': `${siteConfig.url}/#organization` },
           inLanguage: 'en',
         },
-        ...serviceNames.map((name) => ({
+        ...servicePages.map((service) => ({
           '@context': 'https://schema.org',
           '@type': 'Service',
-          name,
+          name: service.name,
+          description: service.description,
+          serviceType: service.shortName,
           provider: { '@id': `${siteConfig.url}/#organization` },
-          url: `${siteConfig.url}/#services`,
+          url: `${siteConfig.url}/services/${service.slug}`,
         })),
         {
           '@context': 'https://schema.org',

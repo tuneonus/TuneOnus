@@ -14,7 +14,7 @@ const geistSans = Geist({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "TuneOnus | AI & Software Development",
+    default: "TuneOnus | AI, Web & Mobile App Development for Startups",
     template: "%s | TuneOnus",
   },
   description: siteConfig.description,
@@ -29,17 +29,17 @@ export const metadata: Metadata = {
     shortcut: "/icon.svg",
   },
   openGraph: {
-    title: "TuneOnus | AI & Software Development Company",
+    title: "TuneOnus | AI, Web & Mobile App Development for Startups",
     description: siteConfig.description,
     url: siteConfig.url,
     siteName: siteConfig.name,
     images: [
       {
         url: siteConfig.ogImage,
-        width: 1024,
-        height: 1024,
+        width: siteConfig.ogImageWidth,
+        height: siteConfig.ogImageHeight,
         alt: "TuneOnus — Tune The Future",
-        type: "image/jpeg",
+        type: siteConfig.ogImageType,
       }
     ],
     locale: "en_US",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "TuneOnus | AI & Software Development",
+    title: "TuneOnus | AI, Web & Mobile App Development for Startups",
     description: siteConfig.description,
     images: [siteConfig.ogImage],
   },

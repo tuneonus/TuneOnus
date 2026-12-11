@@ -9,6 +9,8 @@ import design from './page.module.css';
 import { Card } from '../../../components/ui/Card';
 import { apps } from '../../../content/apps';
 import { absoluteUrl, siteConfig } from '../../../lib/site';
+import { JsonLd } from '../../../components/seo/JsonLd';
+import { appJsonLd } from '../../../lib/structuredData';
 
 const app = apps[0];
 const title = 'PaisiQ — Personal Finance App | TuneOnus';
@@ -28,6 +30,7 @@ export const metadata: Metadata = {
 export default function PaisiQAppPage() {
   return (
     <>
+      <JsonLd data={appJsonLd(app)} />
       <Navbar />
       <main className={`section ${styles.page}`}>
         <div className="container">
@@ -36,7 +39,7 @@ export default function PaisiQAppPage() {
             <div className={design.heroCopy}>
               <p className={design.badge}><span aria-hidden="true" /> Live on Android · {app.category}</p>
               <div className={styles.identity}>
-                <h1 className={design.title}>{app.name}<span>Money, made clear.</span></h1>
+                <h1 className={design.title}>{app.name}{' '}<span>Money, made clear.</span></h1>
               </div>
               <p className={styles.brand}>By {app.brand}</p>
               <p className={styles.description}>{app.description}</p>

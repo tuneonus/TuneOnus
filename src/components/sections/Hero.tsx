@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 import dynamic from 'next/dynamic';
 import styles from './Hero.module.css';
 import { Button } from '../ui/Button';
@@ -8,11 +8,18 @@ import { canUseWebGL } from '../../lib/webgl';
 
 const AIGlobe = dynamic(() => import('../three/AIGlobe'), { ssr: false });
 
+let webglSupport: boolean | undefined;
+const subscribeNoop = () => () => {};
+const getWebGLSnapshot = () => (webglSupport ??= canUseWebGL());
+const getServerSnapshot = () => null;
+
 export default function Hero() {
   const [showGlobe, setShowGlobe] = useState(false);
+  // null on the server; false on devices without WebGL, which hides the globe box so no empty gap is left under the hero.
+  const webglReady = useSyncExternalStore<boolean | null>(subscribeNoop, getWebGLSnapshot, getServerSnapshot);
 
   useEffect(() => {
-    if (!canUseWebGL()) return;
+    if (!getWebGLSnapshot()) return;
     const delay = window.innerWidth < 768 ? 150 : 500;
     const timer = window.setTimeout(() => setShowGlobe(true), delay);
     return () => window.clearTimeout(timer);
@@ -46,9 +53,11 @@ export default function Hero() {
         </div>
 
         {/* Responsive 3D AI globe */}
-        <div className={styles.globeWrapper}>
-          {showGlobe && <AIGlobe />}
-        </div>
+        {webglReady !== false && (
+          <div className={styles.globeWrapper}>
+            {showGlobe && <AIGlobe />}
+          </div>
+        )}
       </div>
     </section>
   );

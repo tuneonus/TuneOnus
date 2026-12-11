@@ -9,6 +9,8 @@ import design from '../paisiq/page.module.css';
 import { Card } from '../../../components/ui/Card';
 import { apps } from '../../../content/apps';
 import { absoluteUrl, siteConfig } from '../../../lib/site';
+import { JsonLd } from '../../../components/seo/JsonLd';
+import { appJsonLd } from '../../../lib/structuredData';
 
 const app = apps[2]; // OnusFit is index 2
 const title = 'OnusFit — AI Fitness, Workout & Nutrition App | TuneOnus';
@@ -58,6 +60,7 @@ const screenshots = [
 export default function OnusFitAppPage() {
   return (
     <>
+      <JsonLd data={appJsonLd(app)} />
       <Navbar />
       <main className={`section ${styles.page}`}>
         <div className="container">
@@ -73,7 +76,7 @@ export default function OnusFitAppPage() {
               </p>
               <div className={styles.identity}>
                 <h1 className={design.title}>
-                  {app.name}
+                  {app.name}{' '}
                   <span>AI Fitness, made personal.</span>
                 </h1>
               </div>

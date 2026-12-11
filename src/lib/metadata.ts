@@ -14,10 +14,10 @@ export function createPageMetadata(title: string, description: string, path: str
       type: 'website',
       images: [{
         url: siteConfig.ogImage,
-        width: 1024,
-        height: 1024,
+        width: siteConfig.ogImageWidth,
+        height: siteConfig.ogImageHeight,
         alt: 'TuneOnus — Tune The Future',
-        type: 'image/jpeg',
+        type: siteConfig.ogImageType,
       }],
     },
     twitter: {

@@ -19,6 +19,8 @@ export type ServicePage = {
   industries: string[];
   faqs: ServiceFaq[];
   related: string[];
+  /** Slugs of TuneOnus's own apps that show this kind of work. */
+  examples?: string[];
 };
 
 export const servicePages: ServicePage[] = [
@@ -42,6 +44,7 @@ export const servicePages: ServicePage[] = [
       { question: 'How does an AI development project begin?', answer: 'It begins by clarifying the user problem, approved data, desired output, workflow constraints, and where human review is required before selecting an implementation approach.' },
     ],
     related: ['ai-agent-development', 'backend-api-development', 'saas-development'],
+    examples: ['onusfit'],
   },
   {
     slug: 'ai-agent-development',
@@ -60,7 +63,7 @@ export const servicePages: ServicePage[] = [
     faqs: [
       { question: 'What is the difference between an AI agent and a chatbot?', answer: 'A chatbot primarily exchanges messages. An agent workflow may also use approved tools, retrieve relevant information, coordinate steps, and route actions or decisions to people.' },
       { question: 'Can an AI agent include human approval?', answer: 'Yes. Human review can be included before sensitive actions, external communication, or other workflow steps that should not be completed automatically.' },
-      { question: 'What workflows can an AI assistant support?', answer: 'Repository-supported examples include support triage, scheduling, document processing, knowledge retrieval, data analysis, reporting, and connected system workflows.' },
+      { question: 'What workflows can an AI assistant support?', answer: 'Examples include support triage, scheduling, document processing, knowledge retrieval, data analysis, reporting, and connected system workflows.' },
     ],
     related: ['ai-development', 'backend-api-development', 'web-development'],
   },
@@ -81,7 +84,7 @@ export const servicePages: ServicePage[] = [
     faqs: [
       { question: 'What types of web applications does TuneOnus build?', answer: 'TuneOnus supports customer-facing applications, SaaS interfaces, portals, dashboards, internal tools, and web experiences connected to backend services.' },
       { question: 'Does web development include backend integration?', answer: 'Yes. A web engagement can include the APIs, authentication, databases, and system integrations needed by the interface.' },
-      { question: 'Which web technologies are used?', answer: 'The verified repository stack includes React, Next.js, TypeScript, Node.js, Python, and cloud platforms. The appropriate combination depends on the product.' },
+      { question: 'Which web technologies are used?', answer: 'TuneOnus works with React, Next.js, TypeScript, Node.js, Python, and cloud platforms. The right combination depends on the product. This website itself is built with Next.js.' },
     ],
     related: ['saas-development', 'backend-api-development', 'mobile-development'],
   },
@@ -100,11 +103,12 @@ export const servicePages: ServicePage[] = [
     technologies: ['React Native', 'Flutter', 'Swift', 'Kotlin', 'TypeScript', 'Node.js', 'Cloud'],
     industries: ['Startups', 'Enterprises', 'Finance', 'Retail', 'Productivity', 'Healthcare'],
     faqs: [
-      { question: 'Does TuneOnus build cross-platform mobile applications?', answer: 'Yes. Cross-platform mobile development is part of the verified service offering, with React Native and Flutter included in the repository technology stack.' },
+      { question: 'Does TuneOnus build cross-platform mobile applications?', answer: 'Yes. TuneOnus builds cross-platform mobile applications with React Native and Flutter, and has published its own Android apps on Google Play.' },
       { question: 'Can the same backend support web and mobile products?', answer: 'Often, yes. A shared API and backend can support web and mobile clients when authentication, data contracts, and product requirements are planned accordingly.' },
       { question: 'Does mobile development include release support?', answer: 'The service can include testing, production preparation, and release support. Exact responsibilities should be defined in the project scope.' },
     ],
     related: ['backend-api-development', 'web-development', 'saas-development'],
+    examples: ['paisiq', 'tunestack', 'onusfit'],
   },
   {
     slug: 'saas-development',
@@ -121,7 +125,7 @@ export const servicePages: ServicePage[] = [
     technologies: ['React', 'Next.js', 'TypeScript', 'Node.js', 'Python', 'Cloud'],
     industries: ['Startups', 'Enterprises', 'Finance', 'Retail', 'Productivity', 'Healthcare'],
     faqs: [
-      { question: 'Can TuneOnus help build a SaaS MVP?', answer: 'Yes. The repository describes an MVP engagement focused on defining and building a production-ready core feature set within an agreed scope.' },
+      { question: 'Can TuneOnus help build a SaaS MVP?', answer: 'Yes. The MVP Launchpad engagement focuses on defining and building a production-ready core feature set within an agreed scope.' },
       { question: 'Does every SaaS product require multi-tenancy?', answer: 'No. Multi-tenancy should be used when the account, workspace, data-separation, and operating model require it rather than added by default.' },
       { question: 'Can SaaS development include subscriptions and permissions?', answer: 'Yes. Subscription integration, role-based access, account workflows, and administrative interfaces can be included when required by the product scope.' },
     ],
@@ -144,7 +148,7 @@ export const servicePages: ServicePage[] = [
     faqs: [
       { question: 'Can TuneOnus build an API for an existing frontend or mobile app?', answer: 'Yes. Backend and API work can support an existing interface when its data, authentication, integration, and deployment requirements are understood.' },
       { question: 'Does backend development include authentication and permissions?', answer: 'It can. Authentication, role-based permissions, account workflows, and data-access boundaries can be included in the agreed backend scope.' },
-      { question: 'Which backend and cloud technologies are supported?', answer: 'The verified repository references Node.js, Python, TypeScript, APIs, and deployment on AWS, Google Cloud, or Azure.' },
+      { question: 'Which backend and cloud technologies are supported?', answer: 'TuneOnus works with Node.js, Python, TypeScript and REST APIs, and deploys on AWS, Google Cloud, or Azure.' },
     ],
     related: ['web-development', 'mobile-development', 'ai-agent-development'],
   },
