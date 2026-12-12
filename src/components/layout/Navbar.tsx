@@ -65,6 +65,7 @@ export default function Navbar() {
     { name: 'About', href: '/#about' },
     { name: 'Services', href: '/services' },
     { name: 'Apps', href: '/apps' },
+    { name: 'OnusSync', href: '/apps/onussync' },
     { name: 'Portfolio', href: '/#portfolio' },
     { name: 'FAQ', href: '/#faq' },
     { name: 'Contact Us', href: '/#contact-form' },
