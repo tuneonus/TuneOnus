@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import Navbar from '../../../components/layout/Navbar';
-import Footer from '../../../components/layout/Footer';
-import { Card } from '../../../components/ui/Card';
-import { absoluteUrl, siteConfig } from '../../../lib/site';
+import Navbar from '@/shared/layout/Navbar';
+import Footer from '@/shared/layout/Footer';
+import { Card } from '@/shared/ui/Card';
+import { absoluteUrl, siteConfig } from '@/shared/lib/site';
 
 const title = 'OnusFit Support & Help Center | TuneOnus';
 const description =

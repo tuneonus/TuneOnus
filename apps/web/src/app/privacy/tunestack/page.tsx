@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
-import Navbar from '../../../components/layout/Navbar';
-import Footer from '../../../components/layout/Footer';
-import { absoluteUrl } from '../../../lib/site';
+import Navbar from '@/shared/layout/Navbar';
+import Footer from '@/shared/layout/Footer';
+import { absoluteUrl } from '@/shared/lib/site';
 
 const title = 'TuneStack Privacy Policy | TuneOnus';
 const description = 'How TuneStack handles local inventory records, camera access, app security, backups, sharing, and privacy requests.';

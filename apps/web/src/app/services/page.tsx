@@ -1,12 +1,12 @@
 import Link from 'next/link';
-import Navbar from '../../components/layout/Navbar';
-import Footer from '../../components/layout/Footer';
-import { JsonLd } from '../../components/seo/JsonLd';
-import { ScrollReveal } from '../../components/ui/ScrollReveal';
-import { serviceHubFaqs, servicePages } from '../../content/services';
-import { createPageMetadata } from '../../lib/metadata';
-import { siteConfig } from '../../lib/site';
-import styles from '../../components/services/ServicePage.module.css';
+import Navbar from '@/shared/layout/Navbar';
+import Footer from '@/shared/layout/Footer';
+import { JsonLd } from '@/shared/seo/JsonLd';
+import { ScrollReveal } from '@/shared/ui/ScrollReveal';
+import { serviceHubFaqs, servicePages } from '@/features/services/content/services';
+import { createPageMetadata } from '@/shared/seo/metadata';
+import { siteConfig } from '@/shared/lib/site';
+import styles from '@/features/services/ServicePage.module.css';
 
 const description = 'Explore TuneOnus AI, AI agent, web, mobile, SaaS, backend, API, automation, and integration development services.';
 

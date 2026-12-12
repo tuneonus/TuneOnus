@@ -1,16 +1,16 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
-import Navbar from '../../../components/layout/Navbar';
-import Footer from '../../../components/layout/Footer';
-import GooglePlayButton from '../../../components/apps/GooglePlayButton';
-import styles from '../../../components/apps/Product.module.css';
+import Navbar from '@/shared/layout/Navbar';
+import Footer from '@/shared/layout/Footer';
+import GooglePlayButton from '@/features/products/GooglePlayButton';
+import styles from '@/features/products/Product.module.css';
 import design from './page.module.css';
-import { Card } from '../../../components/ui/Card';
-import { apps } from '../../../content/apps';
-import { absoluteUrl, siteConfig } from '../../../lib/site';
-import { JsonLd } from '../../../components/seo/JsonLd';
-import { appJsonLd } from '../../../lib/structuredData';
+import { Card } from '@/shared/ui/Card';
+import { apps } from '@/features/products/content/apps';
+import { absoluteUrl, siteConfig } from '@/shared/lib/site';
+import { JsonLd } from '@/shared/seo/JsonLd';
+import { appJsonLd } from '@/shared/seo/structuredData';
 
 const app = apps[0];
 const title = 'PaisiQ — Personal Finance App | TuneOnus';

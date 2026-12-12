@@ -1,8 +1,8 @@
 import React from 'react';
 import Link from 'next/link';
-import { Button } from '../components/ui/Button';
-import Navbar from '../components/layout/Navbar';
-import Footer from '../components/layout/Footer';
+import { Button } from '@/shared/ui/Button';
+import Navbar from '@/shared/layout/Navbar';
+import Footer from '@/shared/layout/Footer';
 
 export default function NotFound() {
   return (

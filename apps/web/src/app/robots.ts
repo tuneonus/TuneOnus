@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next'
-import { siteConfig } from '../lib/site';
+import { siteConfig } from '@/shared/lib/site';
 export const dynamic = 'force-static';
  
 export default function robots(): MetadataRoute.Robots {

@@ -1,10 +1,10 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import ServicePage from '../../../components/services/ServicePage';
-import { JsonLd } from '../../../components/seo/JsonLd';
-import { servicePages, servicesBySlug } from '../../../content/services';
-import { createPageMetadata } from '../../../lib/metadata';
-import { siteConfig } from '../../../lib/site';
+import ServicePage from '@/features/services/ServicePage';
+import { JsonLd } from '@/shared/seo/JsonLd';
+import { servicePages, servicesBySlug } from '@/features/services/content/services';
+import { createPageMetadata } from '@/shared/seo/metadata';
+import { siteConfig } from '@/shared/lib/site';
 
 type Props = { params: Promise<{ slug: string }> };
 

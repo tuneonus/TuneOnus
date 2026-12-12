@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
-import Navbar from '../../../components/layout/Navbar';
-import Footer from '../../../components/layout/Footer';
-import { absoluteUrl, siteConfig } from '../../../lib/site';
+import Navbar from '@/shared/layout/Navbar';
+import Footer from '@/shared/layout/Footer';
+import { absoluteUrl, siteConfig } from '@/shared/lib/site';
 
 const title = 'PaisiQ Privacy Policy | TuneOnus';
 const description = 'Learn how PaisiQ stores local financial data and uses advertising, notifications, exports, and Android application services.';

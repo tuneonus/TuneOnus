@@ -1,24 +1,24 @@
 import type { Metadata } from "next";
-import Navbar from "../components/layout/Navbar";
-import Hero from "../components/sections/Hero";
-import Services from "../components/sections/Services";
-import AIAgents from "../components/sections/AIAgents";
-import Solutions from "../components/sections/Solutions";
-import LiveProducts from "../components/sections/LiveProducts";
-import FeaturedProjects from "../components/sections/FeaturedProjects";
-import WhyTuneOnus from "../components/sections/WhyTuneOnus";
-import Process from "../components/sections/Process";
-import EngagementModels from "../components/sections/EngagementModels";
-import TechStack from "../components/sections/TechStack";
-import CTA from "../components/sections/CTA";
-import Contact from "../components/sections/Contact";
-import FAQ from "../components/sections/FAQ";
-import Footer from "../components/layout/Footer";
-import { JsonLd } from "../components/seo/JsonLd";
-import { absoluteUrl, siteConfig } from "../lib/site";
-import { homeFaqs } from "../content/home";
-import { servicePages } from "../content/services";
-import ParticleBackgroundClient from "../components/three/ParticleBackgroundClient";
+import Navbar from "@/shared/layout/Navbar";
+import Hero from "@/features/home/Hero";
+import Services from "@/features/services/Services";
+import AIAgents from "@/features/home/AIAgents";
+import Solutions from "@/features/home/Solutions";
+import LiveProducts from "@/features/products/LiveProducts";
+import FeaturedProjects from "@/features/home/FeaturedProjects";
+import WhyTuneOnus from "@/features/home/WhyTuneOnus";
+import Process from "@/features/home/Process";
+import EngagementModels from "@/features/home/EngagementModels";
+import TechStack from "@/features/home/TechStack";
+import CTA from "@/features/home/CTA";
+import Contact from "@/features/contact/Contact";
+import FAQ from "@/features/home/FAQ";
+import Footer from "@/shared/layout/Footer";
+import { JsonLd } from "@/shared/seo/JsonLd";
+import { absoluteUrl, siteConfig } from "@/shared/lib/site";
+import { homeFaqs } from "@/features/home/content/home";
+import { servicePages } from "@/features/services/content/services";
+import ParticleBackgroundClient from "@/shared/three/ParticleBackgroundClient";
 
 export const metadata: Metadata = {
   alternates: { canonical: '/' },

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
-import { absoluteUrl, siteConfig } from '../lib/site';
-import { servicePages } from '../content/services';
+import { absoluteUrl, siteConfig } from '@/shared/lib/site';
+import { servicePages } from '@/features/services/content/services';
 export const dynamic = 'force-static';
  
 export default function sitemap(): MetadataRoute.Sitemap {
