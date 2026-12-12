@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
-import ProductCard from '../../components/apps/ProductCard';
-import styles from '../../components/apps/Product.module.css';
+import ProductCard from '@/features/products/ProductCard';
+import styles from '@/features/products/Product.module.css';
 import design from './page.module.css';
-import Navbar from '../../components/layout/Navbar';
-import Footer from '../../components/layout/Footer';
-import { apps } from '../../content/apps';
-import { absoluteUrl } from '../../lib/site';
+import Navbar from '@/shared/layout/Navbar';
+import Footer from '@/shared/layout/Footer';
+import { apps } from '@/features/products/content/apps';
+import { absoluteUrl } from '@/shared/lib/site';
 
 export const metadata: Metadata = {
   title: { absolute: 'Apps | TuneOnus' },

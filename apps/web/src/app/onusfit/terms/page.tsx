@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import Navbar from '../../../components/layout/Navbar';
-import Footer from '../../../components/layout/Footer';
-import { absoluteUrl, siteConfig } from '../../../lib/site';
+import Navbar from '@/shared/layout/Navbar';
+import Footer from '@/shared/layout/Footer';
+import { absoluteUrl, siteConfig } from '@/shared/lib/site';
 
 const title = 'OnusFit Terms of Service | TuneOnus';
 const description =
