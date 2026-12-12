@@ -2,3 +2,17 @@
 node_modules/
 .DS_Store
 .vercel
+
+# env files (keep the example)
+.env*
+!.env.example
+
+# build output
+.next/
+out/
+build/
+dist/
+
+# TypeScript / Next generated
+*.tsbuildinfo
+next-env.d.ts
